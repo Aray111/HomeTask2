@@ -1,0 +1,18 @@
+:root {
+    --bg: #0e1621;
+    --card: #1c2532;
+    --text: #ffffff;
+    --muted: #e0e0e0;
+    --subtle: #b0bec5;
+    --accent: #00b4d8;
+    --radius: 18px;
+    --shadow: 0 14px 30px rgba(0, 0, 0, .45);
+    --card-width: clamp(960px, 72vw, 1280px);
+    --card-height: clamp(420px, 48vh, 600px);
+    --img-w: clamp(420px, 38vw, 560px);
+    --pad: clamp(40px, 4vw, 72px);
+    --fs-text: clamp(1.2rem, 1.6vw, 1.45rem);
+    --fs-name: clamp(1.05rem, 1.3vw, 1.25rem);
+    --fs-title: clamp(.9rem, 1.1vw, 1.05rem);
+    --fs-quote: clamp(3.6rem, 4.2vw, 5rem);
+}
